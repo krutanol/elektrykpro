@@ -1,0 +1,75 @@
+<svg viewBox="0 0 420 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Корпус щитка -->
+  <rect x="60" y="30" width="300" height="400" rx="18" fill="#1a1a2e" stroke="#f59e0b" stroke-width="2.5"/>
+  <rect x="78" y="50" width="264" height="362" rx="10" fill="#0d0d1a"/>
+
+  <!-- Верхній рейл — автомати ряд 1 -->
+  <rect x="98" y="75" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="163" y="75" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="228" y="75" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <!-- перемикачі ввімкнені (сині) -->
+  <rect x="116" y="83" width="16" height="18" rx="3" fill="#3b82f6"/>
+  <rect x="181" y="83" width="16" height="18" rx="3" fill="#3b82f6"/>
+  <rect x="246" y="83" width="16" height="18" rx="3" fill="#3b82f6"/>
+
+  <!-- Автомати ряд 2 -->
+  <rect x="98" y="122" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="163" y="122" width="52" height="34" rx="6" fill="#3a1c1c" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="228" y="122" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="116" y="130" width="16" height="18" rx="3" fill="#3b82f6"/>
+  <rect x="181" y="130" width="16" height="18" rx="3" fill="#ef4444"/>
+  <rect x="246" y="130" width="16" height="18" rx="3" fill="#3b82f6"/>
+
+  <!-- Автомати ряд 3 -->
+  <rect x="98" y="169" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="163" y="169" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="228" y="169" width="52" height="34" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="116" y="177" width="16" height="18" rx="3" fill="#3b82f6"/>
+  <rect x="181" y="177" width="16" height="18" rx="3" fill="#3b82f6"/>
+  <rect x="246" y="177" width="16" height="18" rx="3" fill="#3b82f6"/>
+
+  <!-- DIN рейл -->
+  <rect x="90" y="215" width="240" height="7" rx="3" fill="#374151"/>
+  <rect x="90" y="216" width="240" height="3" rx="2" fill="#4b5563"/>
+
+  <!-- Вертикальні дроти -->
+  <line x1="124" y1="109" x2="124" y2="216" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <line x1="189" y1="109" x2="189" y2="216" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <line x1="254" y1="109" x2="254" y2="216" stroke="#3b82f6" stroke-width="2.5" stroke-dasharray="5 3"/>
+
+  <!-- УЗО / диф-автомат -->
+  <rect x="130" y="238" width="160" height="50" rx="8" fill="#162032" stroke="#f59e0b" stroke-width="2"/>
+  <text x="174" y="258" fill="#f59e0b" font-size="10" font-family="monospace" font-weight="bold">УЗО</text>
+  <text x="157" y="275" fill="#94a3b8" font-size="9" font-family="monospace">40A / 30mA</text>
+  <circle cx="148" cy="263" r="7" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="144" y="259" width="8" height="8" rx="1" fill="#3b82f6"/>
+  <circle cx="292" cy="263" r="7" fill="#22c55e" opacity="0.15" stroke="#22c55e" stroke-width="1.5"/>
+  <circle cx="292" cy="263" r="3.5" fill="#22c55e"/>
+
+  <!-- Шина заземлення -->
+  <rect x="90" y="305" width="240" height="12" rx="3" fill="#1a2e1a" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="124" y1="305" x2="124" y2="317" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="154" y1="305" x2="154" y2="317" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="184" y1="305" x2="184" y2="317" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="214" y1="305" x2="214" y2="317" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="244" y1="305" x2="244" y2="317" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="274" y1="305" x2="274" y2="317" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="92" y="298" fill="#22c55e" font-size="8" font-family="monospace">PE</text>
+
+  <!-- Кабелі знизу -->
+  <path d="M124 317 Q124 360 105 380 L105 430" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M184 317 Q184 360 184 380 L184 430" stroke="#22c55e" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M254 317 Q254 360 263 380 L263 430" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Індикатор живлення -->
+  <circle cx="310" cy="65" r="13" fill="#0d1f0d" stroke="#22c55e" stroke-width="2"/>
+  <circle cx="310" cy="65" r="6" fill="#22c55e"/>
+  <circle cx="310" cy="65" r="11" fill="none" stroke="#22c55e" stroke-width="1" opacity="0.3"/>
+  <text x="296" y="88" fill="#22c55e" font-size="7" font-family="monospace">ON</text>
+
+  <!-- Блискавка по центру -->
+  <path d="M210 335 L196 362 L210 362 L193 392 L222 358 L207 358 Z" fill="#f59e0b" opacity="0.85"/>
+
+  <!-- Свічення навколо щитка -->
+  <rect x="60" y="30" width="300" height="400" rx="18" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.3"/>
+</svg>
